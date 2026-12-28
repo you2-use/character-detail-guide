@@ -2,11 +2,11 @@
 
 캐릭터 카드 정보를 AI로 정리하거나 직접 작성해 텍스트·HTML 상세 가이드로 저장하고, Marinara Engine의 캐릭터 목록에서 바로 열어 볼 수 있는 확장입니다.
 
-- 확장 버전: **v2.1.0**
-- 제작 환경: **Marinara Engine v2.5.0**
+- 확장 버전: **v2.1.2**
+- 제작 환경: **Marinara Engine v2.5.4**
 - 설치 방법: GitHub 확장 관리자 또는 ZIP 직접 설치
 
-[ZIP 다운로드](https://github.com/you2-use/character-detail-guide/releases/latest/download/marinara-character-detail-guide.personal-extension.zip) · [릴리스 안내](https://github.com/you2-use/character-detail-guide/releases/tag/v2.1.0)
+[ZIP 다운로드](https://github.com/you2-use/character-detail-guide/releases/latest/download/marinara-character-detail-guide.personal-extension.zip) · [릴리스 안내](https://github.com/you2-use/character-detail-guide/releases/tag/v2.1.2)
 
 ## 주요 기능
 
@@ -40,7 +40,7 @@ GitHub 확장 관리자가 설치되어 있고 켜져 있어야 합니다.
    ```
 
 3. **manifest.json**을 선택하고 **내용 확인**을 누릅니다.
-4. 확장 이름이 **캐릭터 상세 가이드**, 버전이 **v2.1.0**인지 확인하고 **설치**를 누릅니다.
+4. 확장 이름이 **캐릭터 상세 가이드**, 버전이 **v2.1.2**인지 확인하고 **설치**를 누릅니다.
 5. **검토 후 켜기**를 열어 코드와 **전체 페이지 접근** 권한을 확인한 뒤 실행을 승인합니다.
 
 공개 저장소이므로 설치하는 사람은 GitHub 로그인이나 토큰이 필요하지 않습니다. 관리자에서는 저장소의 **manifest.json**을 선택하세요.
@@ -123,6 +123,18 @@ AI를 사용하려면 편집 화면에서 **AI 작성**을 펼치고 AI 연결·
 | 업데이트 후 화면 상태가 남아 있어요. | 업데이트된 코드의 실행을 승인한 뒤 페이지를 새로고침하세요. |
 
 ## 업데이트 내역
+
+### v2.1.2
+
+- 캐릭터 목록에서 변경된 행만 갱신하고, 채팅 응답 생성 중 불필요한 화면 검사 감소
+- 모아보기에서 새 검색을 시작하거나 창을 닫으면 이전 검색 요청 취소
+- 편집 중 중복 화면 갱신과 저장 용량 계산을 줄이고 배포 파일 최적화
+
+### v2.1.1
+
+- Marinara Engine v2.5.4의 통합 카드 편집기와 중첩 폴더에서 캐릭터 ID를 확인하는 방식 개선
+- AI 작성 목록에서 비채팅 연결, 비활성 연결, 모델이 지정되지 않은 연결 제외
+- 모아보기 하단에 현재 저장 용량 표시
 
 ### v2.1.0
 
